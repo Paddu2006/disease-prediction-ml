@@ -1,0 +1,4 @@
+Model,Accuracy,AUC,CV_Mean,CV_Std
+Logistic Regression,87.0,0.9354,80.25,3.91
+Random Forest,80.0,0.9391,75.5,1.7
+Support Vector Machine,87.0,0.9292,79.75,3.48
